@@ -22,7 +22,7 @@ fn main() {
             Err(_) => continue,
         };
 
-	println!("Your guessed: {guess}");
+	    println!("Your guessed: {guess}");
 
         match guess.cmp(&secret_number) {
             Ordering::Less => println!("Too small!"),
